@@ -2,14 +2,19 @@ Maxwell Fetterman
 *all CSE 2102 Labs*
 12/17/2026
 
-
+NOTE: if you don't want zips, use:
+```
+git clone --filter=blob:none --sparse https://github.com/USER/REPO.git && cd REPO && git sparse-checkout set --no-cone '/*' '!/zips/'
+```
 They each have their own readme, simple website is la8, and all the zips are in zips/.
 
-I'm 90% that all of the CLAs etc. are listed in readme's , so basic commands:
-
+All of the CLAs etc. are listed in readme's , so basic commands:
+```
 cd lab#
 cat README.md
 [do whatever README says.]
+```
+
 	- Every Lab has commands for both running & testing.
 	- Most labs have a REPORT.md that explain in plain language or show architecture. README is the source of truth for running/testing.
 	- Make sure you're in the right dir, and that you run compile commands 1st.
