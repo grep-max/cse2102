@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Space Quiz</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<main class="card">
+    <h1>🪐 Space Quiz</h1>
+    <p class="muted" th:text="|${total} true-or-false questions about our solar system. You get instant feedback after every answer and a full review at the end.|">questions</p>
+    <a class="btn" th:href="@{/restart}">Start quiz</a>
+</main>
+</body>
+</html>

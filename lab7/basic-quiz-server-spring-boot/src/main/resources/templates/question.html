@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz question</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header><a th:href="@{/}">🪐 Space Quiz</a><a th:href="@{/restart}">Restart</a></header>
+<main class="card">
+    <div th:if="${feedback != null}" class="alert" th:classappend="${feedback.isCorrect()} ? good : bad">
+        <strong th:text="${feedback.isCorrect()} ? 'Correct!' : 'Not quite.'">Correct!</strong>
+        <span th:text="|&quot;${feedback.question()}&quot; is ${feedback.expected()}.|">answer</span>
+    </div>
+    <div th:if="${error != null}" class="alert bad" th:text="${error}">error</div>
+
+    <div class="stats">
+        <span id="progress" th:text="|Question ${number} of ${total}|">Question 1 of 10</span>
+        <span id="score" th:text="|Score: ${score.correct} / ${score.answered}|">Score</span>
+    </div>
+    <div class="progress"><div th:style="|width: ${(number - 1) * 100 / total}%|"></div></div>
+
+    <form th:action="@{/get_question}" method="post">
+        <p class="question" id="question" th:text="${question.question}">Question text</p>
+        <div class="choices">
+            <input type="radio" id="trueOption" name="answer" value="true" required>
+            <label for="trueOption">True</label>
+            <input type="radio" id="falseOption" name="answer" value="false">
+            <label for="falseOption">False</label>
+        </div>
+        <button class="btn" type="submit">Submit answer</button>
+    </form>
+</main>
+</body>
+</html>

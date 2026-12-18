@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of Connecticut?",
+    "answers": [{ "answer": "Stamford", "isCorrect": false }, { "answer": "Storrs", "isCorrect": false }, { "answer": "Hartford", "isCorrect": true }]
+  },
+  {
+    "id": 2,
+    "type": "sqrt"
+  },
+  {
+    "id": 3,
+    "question": "What type of number is 101?",
+    "answers": [{ "answer": "prime", "isCorrect": true }, { "answer": "composite", "isCorrect": false }, { "answer": "neither", "isCorrect": false }, { "answer": "both", "isCorrect": false }]
+  },
+  {
+    "id": 4,
+    "question": "How many sides does a hexagon have?",
+    "answers": [{ "answer": "5", "isCorrect": false }, { "answer": "6", "isCorrect": true }, { "answer": "8", "isCorrect": false }]
+  },
+  {
+    "id": 5,
+    "question": "Which planet is the Red Planet?",
+    "answers": [{ "answer": "Venus", "isCorrect": false }, { "answer": "Jupiter", "isCorrect": false }, { "answer": "Mars", "isCorrect": true }]
+  },
+  {
+    "id": 6,
+    "question": "What is 7 x 8?",
+    "answers": [{ "answer": "56", "isCorrect": true }, { "answer": "54", "isCorrect": false }, { "answer": "64", "isCorrect": false }]
+  },
+  {
+    "id": 7,
+    "question": "What is the largest ocean on Earth?",
+    "answers": [{ "answer": "Atlantic", "isCorrect": false }, { "answer": "Pacific", "isCorrect": true }, { "answer": "Indian", "isCorrect": false }]
+  },
+  {
+    "id": 8,
+    "question": "How many bits are in a byte?",
+    "answers": [{ "answer": "4", "isCorrect": false }, { "answer": "16", "isCorrect": false }, { "answer": "8", "isCorrect": true }]
+  },
+  {
+    "id": 9,
+    "question": "What is the UConn mascot?",
+    "answers": [{ "answer": "Eagle", "isCorrect": false }, { "answer": "Husky", "isCorrect": true }, { "answer": "Bulldog", "isCorrect": false }]
+  }
+]

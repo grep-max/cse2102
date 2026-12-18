@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz results</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header><a th:href="@{/}">🪐 Space Quiz</a></header>
+<main class="card">
+    <div th:if="${feedback != null}" class="alert" th:classappend="${feedback.isCorrect()} ? good : bad"
+         th:text="${feedback.isCorrect()} ? 'Correct! That was the last question.' : |Not quite: the answer was ${feedback.expected()}. That was the last question.|">feedback</div>
+    <h1>Quiz complete</h1>
+    <p class="big" id="final-score" th:text="|${score.correct} / ${total}|">0 / 10</p>
+    <p class="muted" th:text="${score.percent >= 80} ? |${score.percent}% — stellar work!| : (${score.percent >= 50} ? |${score.percent}% — good effort, keep exploring.| : |${score.percent}% — time to brush up on astronomy.|)">message</p>
+
+    <table>
+        <tr><th>#</th><th>Question</th><th>Your answer</th><th>Correct</th></tr>
+        <tr th:each="a, stat : ${score.answers}">
+            <td th:text="${stat.count}">1</td>
+            <td th:text="${a.question()}">q</td>
+            <td th:text="${a.given()}" th:class="${a.isCorrect()} ? good : bad">true</td>
+            <td th:text="${a.expected()}">true</td>
+        </tr>
+    </table>
+    <a class="btn" th:href="@{/restart}">Try again</a>
+</main>
+</body>
+</html>
